@@ -23,7 +23,7 @@ O modelo está em [`templates/case-report.md`](templates/case-report.md).
 |---|---|---|
 | SOC146 | Phishing com anexo Excel 4.0 macros | [link](https://github.com/gegwspar/soc-case-reports/blob/main/cases/phishing/soc146-excel-macros.md) |
 | SOC141 | Phishing com URL maliciosa | [link](https://github.com/gegwspar/soc-case-reports/blob/main/cases/phishing/soc141-phishing-url.md) |
-| SOC114 | Phishing "Invoice" | [link](https://github.com/gegwspar/soc-case-reports/tree/main/cases/phishing) |
+| SOC114 | Phishing "Invoice" | [link](https://github.com/gegwspar/soc-case-reports/blob/main/cases/phishing/soc114-invoice-equation-editor.md) |
 | SOC140 | Phishing "COVID19 Vaccine" | [link](https://github.com/gegwspar/soc-case-reports/blob/main/cases/phishing/soc140-covid19-vaccine.md) |
 | SOC120 | Phishing "Meeting" | [link](https://github.com/gegwspar/soc-case-reports/blob/main/cases/phishing/soc120-meeting-internal.md) |
 

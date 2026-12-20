@@ -37,7 +37,6 @@ O modelo está em [`templates/case-report.md`](templates/case-report.md).
 | IDOR | `POST /get_user_info/` com `user_id` sequencial | [link](cases/web-attacks/) |
 | LFI (SOC170) | Path traversal em WebServer1006 | [link](cases/web-attacks/) |
 
-*(Troque cada `[link]` pelo caminho do arquivo quando o relatório estiver pronto.)*
 
 ## Ferramentas usadas
 
